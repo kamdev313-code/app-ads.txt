@@ -1,4 +1,5 @@
 google.com, pub-1152970942567778, DIRECT, f08c47fec0942fa0
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
 pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 bold-win.com, 1013, RESELLER, 71746737d0bab951
